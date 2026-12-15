@@ -1,0 +1,16 @@
+# These processed data are provided by Andrei (Andrew) Eliseev
+o Grid GCC DG-kernel
+v -0.530193806 47.4869423 0
+v -0.535779774 47.4882164 0
+v -0.52655369 47.4881668 0
+v -0.549762666 47.4814835 0
+l 1 3
+l 4 3
+l 2 3
+l 4 2
+l 1 4
+l 1 2
+g Primary substations
+p 4
+g Secondary substations
+p 1 2 3
